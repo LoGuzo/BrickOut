@@ -1,0 +1,9 @@
+C:/Veda2/YY9UE7-A005@조찬우/BrickOut!/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/game.dir
+C:/Veda2/YY9UE7-A005@조찬우/BrickOut!/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Veda2/YY9UE7-A005@조찬우/BrickOut!/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Veda2/YY9UE7-A005@조찬우/BrickOut!/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/Veda2/YY9UE7-A005@조찬우/BrickOut!/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/install.dir
+C:/Veda2/YY9UE7-A005@조찬우/BrickOut!/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+C:/Veda2/YY9UE7-A005@조찬우/BrickOut!/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+C:/Veda2/YY9UE7-A005@조찬우/BrickOut!/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/game_autogen_timestamp_deps.dir
+C:/Veda2/YY9UE7-A005@조찬우/BrickOut!/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/game_autogen.dir

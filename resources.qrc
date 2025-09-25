@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/achievement.wav</file>
+        <file>resources/ball.wav</file>
+        <file>resources/gamecountdown.wav</file>
+        <file>resources/gameover.wav</file>
+        <file>resources/background.png</file>
+        <file>resources/start_music.wav</file>
+    </qresource>
+</RCC>
